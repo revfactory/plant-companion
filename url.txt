@@ -1,0 +1,16 @@
+- 웹소설 : https://brunch.co.kr/brunchbook/agent-era
+- 웹툰 : https://revfactory.github.io/AgentEra-webtoon
+- 논문 : https://github.com/revfactory/claude-code-harness
+- (e-book) Claude Code 시작하기 :  https://revfactory.github.io/claude-code-starter
+- (가이드) 클로드 코드 마스터 : https://claudecode-master.netlify.app
+- (가이드) Agentic AI : https://lesson-agentic-ai.vercel.app
+- AI 트렌드 온보딩 완벽 가이드 : https://revfactory.github.io/ai-trend-onboarding
+
+- (서비스) 마크다운 에디터 : https://mdview.kr
+- (PoC) 미니이모티콘 에디터 : https://mini-moticon.vercel.app
+- (서비스) 이모티콘 메이커 : https://revfactory.github.io/emoticon-maker
+- (웹페이지) 최신 논문 매거진 : https://revfactory.github.io/paper-magazine
+- (강의자료) AI 오픈소스 임팩트 :  https://revfactory.github.io/aioi_slide
+- (대시보드) : AI 하드웨어 재귀가속 : https://super-acceleration.vercel.app
+
+:
